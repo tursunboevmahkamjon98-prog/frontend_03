@@ -29,9 +29,6 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-full bg-primary-foreground flex items-center justify-center">
-                <Wheat className="w-6 h-6 text-primary" />
-              </div>
               <span className="text-xl font-bold tracking-tight">KISHOVARZ</span>
             </Link>
             <p className="text-primary-foreground/80 leading-relaxed">{t.footer.description}</p>
